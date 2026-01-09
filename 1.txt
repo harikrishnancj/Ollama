@@ -1,0 +1,11 @@
+model file
+from modelname
+system instruction
+template 
+paramteter
+
+ollam create modelname -f modelfile
+
+
+publish it in ollam also
+
